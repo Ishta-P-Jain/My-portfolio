@@ -1,329 +1,109 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+
+<html data-theme="light" lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ishta P Jain | Full Stack Developer</title>
-<meta name="description" content="Portfolio of Ishta P Jain, an aspiring full stack developer and open source contributor.">
-<link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#faf9f6" name="theme-color"/>
+<meta content="Ishta P Jain — full stack developer, computer science student and open-source contributor. Explore my work in web engineering and AI." name="description"/>
+<title>Ishta P Jain — Developer &amp; Creative Builder</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<nav>
-  <div class="wrap nav-in">
-    <a href="#home" class="logo">Ishta<span>.</span></a>
-    <div class="links" id="links">
-      <a href="#about">About</a>
-      <a href="#journey">Journey</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#achievements">Achievements</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div style="display:flex;gap:10px;align-items:center">
-      <button class="toggle" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
-        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M5.2 18.8l1.6-1.6M17.2 6.8l1.6-1.6"/></svg>
-        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
-      </button>
-      <button class="toggle menu-btn" id="menu" aria-label="Open menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-  </div>
+<header class="site-header" id="site-header">
+<nav aria-label="Main navigation" class="nav-container container">
+<a aria-label="Ishta P Jain, home" class="brand" href="#home"><span class="brand-mark">i<span>.</span></span> <span>ishta<span class="brand-dot">.</span></span></a>
+<div class="nav-links" id="nav-links">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Work</a><a href="#achievements">Highlights</a>
+<a class="nav-mobile-contact" href="#contact">Let's talk ↗</a>
+</div>
+<div class="nav-actions">
+<button aria-label="Switch to light mode" class="theme-toggle" id="theme-toggle" title="Toggle theme" type="button"><svg class="theme-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"></path></svg></button>
+<a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation" class="menu-button" id="menu-button" type="button"><span></span><span></span></button>
+</div>
 </nav>
+</header>
+<main id="main">
+<section class="hero container" id="home">
+<div class="hero-content">
+<div class="availability"><span class="status-dot"></span> OPEN TO COLLABORATIONS &amp; OPPORTUNITIES</div>
+<p class="hero-intro">Computer science student &amp; developer</p>
+<h1>Ishta P Jain<span>.</span></h1>
+<p class="hero-description">Full-stack developer &amp; computer science student, turning ambitious ideas into thoughtful products — from web apps and APIs to AI-powered experiences.</p>
+<div class="hero-buttons"><a class="button button-primary" href="#projects">Explore my work <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a></div>
+<div class="hero-socials"><span>FIND ME ON</span><a href="https://github.com/Ishta-P-Jain" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a href="https://www.linkedin.com/in/ishta-p-jain/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></div>
+</div>
+<aside class="hero-visual"><div class="identity-card"><span class="identity-label">A LITTLE ABOUT ME</span><div aria-hidden="true" class="identity-monogram">ipj<span>.</span></div><h2>Curiosity meets code.</h2><p>Building thoughtful software, learning in public, and contributing to open source.</p><div class="identity-bottom"><span>Based in Karnataka, India</span><span>↗</span></div></div></aside>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="blob b1"></div><div class="blob b2"></div>
-  <span class="shape sh1"></span><span class="shape sh2"></span><span class="shape sh3"></span><span class="shape sh4"></span><span class="shape sh5"></span>
-  <div class="wrap">
-    <p class="hello reveal">Hello, I'm <span class="wave" aria-hidden="true">&#128075;</span></p>
-    <h1 class="reveal">Ishta P <em>Jain</em></h1>
-    <p class="role reveal">Full Stack Developer</p>
-    <p class="lead reveal">A computer science student who builds web applications end to end, from database design and APIs to AI-powered interfaces, and enjoys exploring whatever is new.</p>
-    <div class="cta reveal">
-      <a class="btn primary" href="#projects">View my work
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn" href="Ishta_P_Jain_Resume.pdf" download>Download resume
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
-    </div>
-    <div class="socials reveal">
-      <a href="https://github.com/Ishta-P-Jain" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
-      <a href="https://www.linkedin.com/in/ishta-p-jain/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg></a>
-      <a href="mailto:ishta.p.jain006@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></a>
-    </div>
-  </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap about">
-    <span class="eyebrow reveal">About me</span>
-    <h2 class="reveal">Curious by nature, builder by habit</h2>
-    <div class="about-grid">
-      <div class="reveal">
-        <p>I'm a Computer Science Engineering student at N M A M Institute of Technology, Karkala, with a strong foundation in Java, Python and MySQL. I enjoy turning ideas into working software: designing databases and APIs, integrating AI features, and debugging real-world issues.</p>
-        <p>I love exploration, in technology and in hobbies alike. When there are several options on the table, I'll usually pick the newer one. That curiosity is what led me to open source, where I've contributed through GirlScript Summer of Code 2026 and the Wikimedia Foundation's Road to Wiki program.</p>
-        <p>Right now I'm looking to grow by contributing to meaningful projects that combine clean code with practical impact.</p>
-      </div>
-      <div class="facts reveal">
-        <div><span>Focus</span><span>Full stack development</span></div>
-        <div><span>Studying</span><span>B.Tech CSE, 2024 to 2028</span></div>
-        <div><span>Based in</span><span>Karkala, Karnataka</span></div>
-        <div><span>Interests</span><span>Open source, AI, exploring</span></div>
-      </div>
-    </div>
-  </div>
+<section class="section container" id="about">
+<div class="section-heading reveal"><span class="section-index">/01</span><div><p class="eyebrow">GET TO KNOW ME</p><h2>A little about <em>my world.</em></h2></div></div>
+<div class="about-layout"><div class="about-copy reveal"><p class="about-lead">Curious by nature. <span>Builder by habit.</span></p><p>I'm a Computer Science Engineering student at NMAM Institute of Technology, Karkala, with a strong foundation in Java, Python and MySQL. I love taking an idea from a blank screen to a working product.</p><p>Whether it's designing databases, developing APIs, integrating AI or contributing to open source, I enjoy solving the tricky problems that make technology meaningful.</p><p>My curiosity brought me into the Wikimedia technical community through Road to Wiki Cohort 2 and into open source through GirlScript Summer of Code 2026.</p><a class="text-link" href="#experience">More about my journey <span>↗</span></a></div>
+<div class="about-info reveal"><div class="info-top"><span>QUICK INTRO</span><span class="decor-spark">✳</span></div><div class="info-row"><span>01 / CURRENTLY</span><strong>B.Tech · CSE</strong></div><div class="info-row"><span>02 / BASED IN</span><strong>Karnataka, India</strong></div><div class="info-row"><span>03 / I ENJOY</span><strong>Full stack · AI · Open source</strong></div><div class="info-row"><span>04 / GRADUATING</span><strong>2028</strong></div><div class="info-footer">always learning, always building ↗</div></div></div>
 </section>
-
-<!-- JOURNEY -->
-<section id="journey">
-  <div class="wrap">
-    <span class="eyebrow reveal">Experience</span>
-    <h2 class="reveal">Professional journey</h2>
-    <div class="timeline">
-      <div class="tl reveal">
-        <span class="when">2026</span>
-        <h3>Road to Wiki Cohort 2: Outstanding Contributor</h3>
-        <div class="org">Wikimedia Foundation</div>
-        <p>Selected for the Wikipedia technical ecosystem program and recognised with an Outstanding Contributor award.</p>
-      </div>
-      <div class="tl reveal">
-        <span class="when">2026</span>
-        <h3>GSSoC'26 Contributor (Top 3%)</h3>
-        <div class="org">GirlScript Summer of Code 2026</div>
-        <p>Ranked in the top 3% of contributors in one of India's largest open source programs.</p>
-      </div>
-      <div class="tl reveal">
-        <span class="when">2026</span>
-        <h3>Skill Development Intern</h3>
-        <div class="org">GAwC Renewables LLP</div>
-        <p>Applied Python to support internal skill-development and automation tasks.</p>
-      </div>
-    </div>
-  </div>
+<section class="section section-soft" id="experience"><div class="container">
+<div class="section-heading reveal"><span class="section-index">/02</span><div><p class="eyebrow">MY JOURNEY</p><h2>Experience &amp; <em>education.</em></h2></div></div>
+<div class="journey-layout"><div class="journey-column reveal"><h3 class="column-title"><span>✳</span> Experience</h3><div class="timeline">
+<article class="timeline-item"><span class="timeline-date">2026</span><div><h4>Outstanding Contributor — Road to Wiki Cohort 2</h4><p class="timeline-org">Wikimedia Foundation</p><p>Recognised for contributions to the Wikipedia technical ecosystem program.</p></div></article>
+<article class="timeline-item"><span class="timeline-date">2026</span><div><h4>GSSoC'26 Contributor · Top 3%</h4><p class="timeline-org">GirlScript Summer of Code</p><p>Ranked among the top 3% of contributors in the 2026 program.</p></div></article>
+<article class="timeline-item"><span class="timeline-date">2026</span><div><h4>Skill Development Intern</h4><p class="timeline-org">GAwC Renewables LLP</p><p>Worked with Python for data processing and internal automation tasks.</p></div></article>
+</div></div><div class="journey-column reveal"><h3 class="column-title"><span>↗</span> Education</h3><div class="education-card"><span class="education-year">2024 — 2028</span><h4>B.Tech in Computer Science &amp; Engineering</h4><p>NMAM Institute of Technology, Karkala</p><div class="education-end"><span>UNDERGRADUATE</span><span>IN PROGRESS</span></div></div><div class="education-card"><span class="education-year">2022 — 2024</span><h4>Pre-University (Class XII)</h4><p>Karkala Jnanasudha Pre-University College</p><div class="education-end"><span>HIGHER SECONDARY</span><strong>92%</strong></div></div></div></div>
+</div></section>
+<section class="section container" id="skills">
+<div class="section-heading reveal"><span class="section-index">/03</span><div><p class="eyebrow">MY TOOLKIT</p><h2>Things I work <em>with.</em></h2><p class="section-desc">An evolving mix of technologies, tools, and fundamentals that help me bring ideas to life.</p></div></div>
+<div class="skills-grid">
+<div class="skill-card reveal"><span class="skill-icon">⌘</span><h3>Languages</h3><div class="skill-tags"><span>Java</span><span>Python</span><span>JavaScript</span><span>C</span></div></div>
+<div class="skill-card reveal"><span class="skill-icon">◈</span><h3>Frontend</h3><div class="skill-tags"><span>React.js</span><span>Vite</span><span>HTML / CSS</span><span>Tailwind CSS</span></div></div>
+<div class="skill-card reveal"><span class="skill-icon">⟡</span><h3>Backend</h3><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span><span>JWT</span></div></div>
+<div class="skill-card reveal"><span class="skill-icon">▤</span><h3>Databases</h3><div class="skill-tags"><span>MySQL</span><span>PostgreSQL</span><span>Firebase</span></div></div>
+<div class="skill-card reveal"><span class="skill-icon">✳</span><h3>Developer tools</h3><div class="skill-tags"><span>Git / GitHub</span><span>Docker</span><span>Postman</span><span>VS Code</span></div></div>
+<div class="skill-card reveal"><span class="skill-icon">{ }</span><h3>Core knowledge</h3><div class="skill-tags"><span>DSA</span><span>OOP</span><span>DBMS</span><span>OS</span><span>Computer Networks</span></div></div>
+</div>
 </section>
-
-<!-- EDUCATION -->
-<section id="education" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow reveal">Education</span>
-    <h2 class="reveal">Where I've studied</h2>
-    <div class="edu">
-      <div class="card reveal">
-        <span class="when">2024 to 2028</span>
-        <h3>B.Tech in Computer Science &amp; Engineering</h3>
-        <div class="sub">N M A M Institute of Technology, Karkala</div>
-        <span class="score">CGPA 8.45</span>
-      </div>
-      <div class="card reveal">
-        <span class="when">2022 to 2024</span>
-        <h3>Pre-University (Class XII)</h3>
-        <div class="sub">Karkala Jnanasudha Pre-University College</div>
-        <span class="score">92%</span>
-      </div>
-    </div>
-  </div>
+<section class="section section-soft" id="projects"><div class="container">
+<div class="section-heading reveal"><span class="section-index">/04</span><div><p class="eyebrow">SELECTED WORK</p><h2>Projects with <em>purpose.</em></h2><p class="section-desc">A collection of applications I have built, experimented with, and learned from.</p></div></div>
+<div class="project-grid"><article class="project-card reveal" data-category="frontend">
+<div class="project-visual visual-teal"><div class="visual-top"><span>01 / FEATURED WORK</span><span class="project-year">Mini Project</span></div><div class="art-content"><div class="route-line"><span class="route-dot"></span><span class="route-dot"></span><span class="route-dot"></span></div><div class="art-caption">NITTE CAMPUS <span>● LIVE ROUTES</span></div><div class="mini-bus">▰ <span>BUS 04</span> →</div></div></div>
+<div class="project-body"><div class="project-heading"><h3>Campus Bus Tracker</h3></div>
+<p>Nitte Bus Tracker: a web app that helps students and staff check college bus routes, timings and stops to the Nitte campus.</p><p class="project-extra">Search by location or bus name and view every stop along each route through a simple, easy-to-use interface. Bus data is stored in a JSON file and loaded in the browser with vanilla JavaScript.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>JSON</span></div><div class="project-actions"><a href="https://github.com/Ishta-P-Jain/Campus-Bus-Tracker-MiniProject" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.22-1.64-1.22-1.64-1-.69.08-.67.08-.67 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.58 1.2 3.22.92.1-.72.39-1.2.71-1.48-2.47-.28-5.07-1.23-5.07-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.1-2.96 0 0 .93-.3 3.08 1.15a10.65 10.65 0 0 1 5.61 0c2.14-1.45 3.07-1.15 3.07-1.15.61 1.54.23 2.68.11 2.96.72.78 1.14 1.78 1.14 3.01 0 4.3-2.61 5.23-5.09 5.51.41.36.77 1.05.77 2.12v3.15c0 .3.2.66.78.54A11.2 11.2 0 0 0 12 .8Z"></path></svg> GitHub</a></div></div>
+</article><article class="project-card reveal featured" data-category="fullstack">
+<div class="project-visual visual-peach"><div class="visual-top"><span>02 / FEATURED WORK</span><span class="project-year">2026</span></div><div class="art-content"><div class="art-terminal"><span>$ cloudguard scan --all</span><span>✓ IAM policy checks</span><span>✓ Storage audit complete</span><span class="terminal-cursor">▌</span></div></div></div>
+<div class="project-body"><div class="project-heading"><h3>CloudGuard AI</h3></div>
+<p>Full-stack cloud security auditing tool that scans simulated AWS environments (S3, IAM, EC2) via LocalStack and detects 10+ categories of misconfigurations with a dynamic 0 to 100 risk score.</p><p class="project-extra">Layered FastAPI backend with SQLAlchemy and Pydantic, backed by a 32-test Pytest suite. Groq LLM integration for remediation guidance with caching and a daily request cap, plus PDF reports and PostgreSQL audit history.</p><div class="tech-list"><span>Python</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span></div><div class="project-actions"><a href="https://github.com/Ishta-P-Jain/CloudGuard-AI" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.22-1.64-1.22-1.64-1-.69.08-.67.08-.67 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.58 1.2 3.22.92.1-.72.39-1.2.71-1.48-2.47-.28-5.07-1.23-5.07-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.1-2.96 0 0 .93-.3 3.08 1.15a10.65 10.65 0 0 1 5.61 0c2.14-1.45 3.07-1.15 3.07-1.15.61 1.54.23 2.68.11 2.96.72.78 1.14 1.78 1.14 3.01 0 4.3-2.61 5.23-5.09 5.51.41.36.77 1.05.77 2.12v3.15c0 .3.2.66.78.54A11.2 11.2 0 0 0 12 .8Z"></path></svg> GitHub</a><a href="https://cloudguard-ai-three.vercel.app/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg> Live demo</a></div></div>
+</article><article class="project-card reveal" data-category="frontend">
+<div class="project-visual visual-purple"><div class="visual-top"><span>03 / FEATURED WORK</span><span class="project-year">Feb to Mar 2026</span></div><div class="art-content"><div class="art-ui"><div class="art-ui-head">HerBot <span>✦</span></div><div class="art-bubble">How can I help you grow?</div><div class="art-bubble art-bubble-right">Explore scholarships ✨</div></div></div></div>
+<div class="project-body"><div class="project-heading"><h3>Unnathi</h3><span class="award-label">✦ Award winner</span></div>
+<p>Women empowerment platform with scholarship, government scheme and internship discovery modules, built for Her-a-thon 2026.</p><p class="project-extra">AI chatbot (HerBot) using the OpenRouter API to answer queries through a React conversational UI. Winner of the Her-a-thon 2026 intercollege hackathon.</p><div class="tech-list"><span>React.js</span><span>Vite</span><span>Tailwind CSS</span><span>React Router</span><span>OpenRouter API</span></div><div class="project-actions"><a href="https://github.com/AtmikaNayak/Unnathi" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.22-1.64-1.22-1.64-1-.69.08-.67.08-.67 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.58 1.2 3.22.92.1-.72.39-1.2.71-1.48-2.47-.28-5.07-1.23-5.07-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.1-2.96 0 0 .93-.3 3.08 1.15a10.65 10.65 0 0 1 5.61 0c2.14-1.45 3.07-1.15 3.07-1.15.61 1.54.23 2.68.11 2.96.72.78 1.14 1.78 1.14 3.01 0 4.3-2.61 5.23-5.09 5.51.41.36.77 1.05.77 2.12v3.15c0 .3.2.66.78.54A11.2 11.2 0 0 0 12 .8Z"></path></svg> GitHub</a><a href="https://unnathi-sage.vercel.app/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg> Live demo</a></div></div>
+</article><article class="project-card reveal" data-category="fullstack">
+<div class="project-visual visual-blue"><div class="visual-top"><span>04 / FEATURED WORK</span><span class="project-year">Jan to Mar 2026</span></div><div class="art-content"><div class="art-ui art-orphan"><div class="art-ui-head">HOPE <span>♡</span></div><div class="art-mini-stats"><span>Care</span><span>Support</span><span>Community</span></div><div class="art-progress"></div><div class="art-progress short"></div></div></div></div>
+<div class="project-body"><div class="project-heading"><h3>Hope Orphanage</h3></div>
+<p>Orphanage management system with a layered architecture (controllers, services, repositories) across 15+ REST APIs supporting 3 user roles.</p><p class="project-extra">Normalized MySQL schema covering children, donors, adoptions, donations and users. OTP email verification to reduce fake registrations, plus a multi-type donation system with offline visit scheduling.</p><div class="tech-list"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>JWT</span></div><div class="project-actions"><a href="https://github.com/Ishta-P-Jain/Orphanage-Management-System" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.22-1.64-1.22-1.64-1-.69.08-.67.08-.67 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.58 1.2 3.22.92.1-.72.39-1.2.71-1.48-2.47-.28-5.07-1.23-5.07-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.1-2.96 0 0 .93-.3 3.08 1.15a10.65 10.65 0 0 1 5.61 0c2.14-1.45 3.07-1.15 3.07-1.15.61 1.54.23 2.68.11 2.96.72.78 1.14 1.78 1.14 3.01 0 4.3-2.61 5.23-5.09 5.51.41.36.77 1.05.77 2.12v3.15c0 .3.2.66.78.54A11.2 11.2 0 0 0 12 .8Z"></path></svg> GitHub</a></div></div>
+</article></div>
+<div class="all-projects reveal">Want to see more? <a href="https://github.com/Ishta-P-Jain" rel="noopener noreferrer" target="_blank">Explore my GitHub <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a></div>
+</div></section>
+<section class="section container" id="achievements">
+<div class="section-heading reveal"><span class="section-index">/05</span><div><p class="eyebrow">MILESTONES</p><h2>A few proud <em>moments.</em></h2></div></div>
+<div class="achievements-grid">
+<article class="achievement-card reveal"><span class="achievement-icon">✳</span><span class="achievement-year">2026 / WIKIMEDIA</span><h3>Outstanding Contributor</h3><p>Road to Wiki Cohort 2 — recognised for technical community contributions.</p></article>
+<article class="achievement-card reveal"><span class="achievement-icon">↗</span><span class="achievement-year">2026 / HACKATHON</span><h3>Her-a-thon Winner</h3><p>Built Unnathi, a women empowerment platform with an AI-powered chatbot.</p></article>
+<article class="achievement-card reveal"><span class="achievement-icon">◈</span><span class="achievement-year">2026 / OPEN SOURCE</span><h3>Top 3% Contributor</h3><p>Ranked in the top 3% at GirlScript Summer of Code 2026.</p></article>
+<article class="achievement-card reveal"><span class="achievement-icon">★</span><span class="achievement-year">2025 / HACKATHON</span><h3>Techrangers 1.1 Winner</h3><p>Built a university course registration system in Java at an intercollege hackathon.</p></article>
+</div>
 </section>
-
-<!-- SKILLS -->
-<section id="skills" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow reveal">Skills</span>
-    <h2 class="reveal">Tools I work with</h2>
-    <div class="skills">
-      <div class="card reveal"><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">C</span></div></div>
-      <div class="card reveal"><h3>Frontend</h3><div class="chips"><span class="chip">React.js</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span></div></div>
-      <div class="card reveal"><h3>Backend</h3><div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span><span class="chip">JWT</span></div></div>
-      <div class="card reveal"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Firebase</span></div></div>
-      <div class="card reveal"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span><span class="chip">VS Code</span><span class="chip">Docker</span></div></div>
-      <div class="card reveal"><h3>Concepts</h3><div class="chips"><span class="chip">OOP</span><span class="chip">DBMS</span><span class="chip">DSA</span><span class="chip">Operating Systems</span><span class="chip">Computer Networks</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow reveal">Projects</span>
-    <h2 class="reveal">Things I've built</h2>
-    <div class="projects">
-
-      <article class="card proj reveal">
-        <div class="top"><h3>Campus Bus Tracker</h3><span class="date">Mini Project</span></div>
-        <ul>
-          <li>Nitte Bus Tracker: a web app that helps students and staff check college bus routes, timings and stops to the Nitte campus.</li>
-          <li>Search by location or bus name and view every stop along each route through a simple, easy-to-use interface.</li>
-          <li>Bus data is stored in a JSON file and loaded in the browser with vanilla JavaScript.</li>
-        </ul>
-        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">JSON</span></div>
-        <div class="plinks">
-          <a href="https://github.com/Ishta-P-Jain/Campus-Bus-Tracker-MiniProject" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-        </div>
-      </article>
-
-      <article class="card proj reveal">
-        <div class="top"><h3>CloudGuard AI</h3><span class="date">2026</span></div>
-        <ul>
-          <li>Full-stack cloud security auditing tool that scans simulated AWS environments (S3, IAM, EC2) via LocalStack and detects 10+ categories of misconfigurations with a dynamic 0 to 100 risk score.</li>
-          <li>Layered FastAPI backend with SQLAlchemy and Pydantic, backed by a 32-test Pytest suite.</li>
-          <li>Groq LLM integration for remediation guidance with caching and a daily request cap, plus PDF reports and PostgreSQL audit history.</li>
-        </ul>
-        <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
-        <div class="plinks">
-          <a href="https://github.com/Ishta-P-Jain/CloudGuard-AI" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-          <a href="https://cloudguard-ai-three.vercel.app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Live demo</a>
-        </div>
-      </article>
-
-      <article class="card proj reveal">
-        <div class="top"><h3>Unnathi</h3><span class="date">Feb to Mar 2026</span></div>
-        <ul>
-          <li>Women empowerment platform with scholarship, government scheme and internship discovery modules, built for Her-a-thon 2026.</li>
-          <li>AI chatbot (HerBot) using the OpenRouter API to answer queries through a React conversational UI.</li>
-          <li><strong>Winner</strong> of the Her-a-thon 2026 intercollege hackathon.</li>
-        </ul>
-        <div class="chips"><span class="chip">React.js</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">React Router</span><span class="chip">OpenRouter API</span></div>
-        <div class="plinks">
-          <a href="https://github.com/AtmikaNayak/Unnathi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-          <a href="https://unnathi-sage.vercel.app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Live demo</a>
-        </div>
-      </article>
-
-      <article class="card proj reveal">
-        <div class="top"><h3>Hope Orphanage</h3><span class="date">Jan to Mar 2026</span></div>
-        <ul>
-          <li>Orphanage management system with a layered architecture (controllers, services, repositories) across 15+ REST APIs supporting 3 user roles.</li>
-          <li>Normalized MySQL schema covering children, donors, adoptions, donations and users.</li>
-          <li>OTP email verification to reduce fake registrations, plus a multi-type donation system with offline visit scheduling.</li>
-        </ul>
-        <div class="chips"><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">MySQL</span><span class="chip">JWT</span><span class="chip">Nodemailer</span></div>
-        <div class="plinks">
-          <a href="https://github.com/Ishta-P-Jain/Orphanage-Management-System" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ACHIEVEMENTS -->
-<section id="achievements" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow reveal">Recognition</span>
-    <h2 class="reveal">Achievements</h2>
-    <div class="ach">
-      <div class="card reveal"><span class="tag">2026 &middot; Wikimedia Foundation</span><h3 style="margin-top:8px;font-size:1.05rem">Outstanding Contributor, Road to Wiki Cohort 2</h3><p>Recognised for contributions to the Wikipedia technical ecosystem program.</p></div>
-      <div class="card reveal"><span class="tag">2026 &middot; Hackathon</span><h3 style="margin-top:8px;font-size:1.05rem">Winner, Her-a-thon 2026</h3><p>Built Unnathi, a women empowerment platform with an AI-powered chatbot for real-time guidance.</p></div>
-      <div class="card reveal"><span class="tag">2026 &middot; Open Source</span><h3 style="margin-top:8px;font-size:1.05rem">GSSoC'26 Contributor, Top 3%</h3><p>Ranked in the top 3% among contributors at GirlScript Summer of Code 2026.</p></div>
-      <div class="card reveal"><span class="tag">2025 &middot; Hackathon</span><h3 style="margin-top:8px;font-size:1.05rem">Winner, Techrangers 1.1</h3><p>Built a University Course Registration System in Java at an intercollege hackathon.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="contact" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow reveal">Contact</span>
-    <h2 class="reveal">Let's connect</h2>
-    <div class="contact-grid">
-      <div class="reveal">
-        <p>Have an idea, an opportunity or just want to say hello? Send a message and I'll get back to you.</p>
-        <div class="clinks">
-          <a href="mailto:ishta.p.jain006@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>ishta.p.jain006@gmail.com</a>
-          <a href="https://www.linkedin.com/in/ishta-p-jain/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>linkedin.com/in/ishta-p-jain</a>
-          <a href="https://github.com/Ishta-P-Jain" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>github.com/Ishta-P-Jain</a>
-        </div>
-      </div>
-      <form id="contact-form" class="reveal" novalidate>
-        <label>Name<input type="text" name="name" required placeholder="Your name"></label>
-        <label>Email<input type="email" name="email" required placeholder="you@example.com"></label>
-        <label>Message<textarea name="message" required placeholder="What would you like to talk about?"></textarea></label>
-        <button class="btn primary" type="submit" style="justify-content:center">Send message</button>
-        <div class="status" id="status" role="status" aria-live="polite"></div>
-      </form>
-    </div>
-  </div>
-</section>
+<section class="contact-section" id="contact"><div class="container">
+<p class="eyebrow reveal">HAVE SOMETHING IN MIND?</p><div class="contact-heading reveal"><h2>Let's build something<br/><em>great together.</em></h2></div>
+<div class="contact-content"><div class="contact-details reveal"><p>Have a project, opportunity, or just want to say hello? My inbox is always open for a good conversation.</p><a class="contact-email" href="mailto:ishta.p.jain006@gmail.com">ishta.p.jain006@gmail.com ↗</a><button class="copy-email" id="copy-email" type="button">Copy email address</button><p id="copy-status" role="status"></p><div class="contact-social"><a href="https://github.com/Ishta-P-Jain" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a href="https://www.linkedin.com/in/ishta-p-jain/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></div></div>
+<form class="contact-form reveal" id="contact-form"><div class="form-two"><label>Your name<input autocomplete="name" name="name" placeholder="Your name" required="" type="text"/></label><label>Your email<input autocomplete="email" name="email" placeholder="you@example.com" required="" type="email"/></label></div><label>Your message<textarea name="message" placeholder="Tell me a little about your idea..." required="" rows="4"></textarea></label><button class="button button-primary" type="submit">Open Gmail draft ↗</button><p aria-live="polite" id="form-status" role="status"></p><p class="contact-note">Opens Gmail in a new tab with your message ready to send. No message is sent automatically.</p><button class="button button-secondary" id="copy-message" type="button">Copy message instead</button></form></div>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap">&copy; <span id="year"></span> Ishta P Jain. Designed and built with curiosity.</div>
-</footer>
-
-<script>
-  // ---- Theme toggle (remembers choice; falls back to system preference) ----
-  var root = document.documentElement;
-  var saved = null;
-  try { saved = localStorage.getItem("theme"); } catch (e) {}
-  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  root.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
-  document.getElementById("theme").addEventListener("click", function () {
-    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (e) {}
-  });
-
-  // ---- Mobile menu ----
-  var links = document.getElementById("links");
-  document.getElementById("menu").addEventListener("click", function () { links.classList.toggle("open"); });
-  links.querySelectorAll("a").forEach(function (a) {
-    a.addEventListener("click", function () { links.classList.remove("open"); });
-  });
-
-  // ---- Scroll reveal animation ----
-  var items = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.12 });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add("in"); });
-  }
-
-  // ---- Contact form ----
-  // 1) Create a free form at https://formspree.io and paste its ID below (the part after /f/).
-  // 2) Until then, the form falls back to opening your email app with the message filled in.
-  var FORMSPREE_ID = "YOUR_FORM_ID";
-  var EMAIL = "ishta.p.jain006@gmail.com";
-  var form = document.getElementById("contact-form");
-  var statusEl = document.getElementById("status");
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var name = form.name.value.trim(), email = form.email.value.trim(), message = form.message.value.trim();
-    if (!name || !email || !message || !/^\S+@\S+\.\S+$/.test(email)) {
-      statusEl.textContent = "Please fill in all fields with a valid email.";
-      return;
-    }
-    if (FORMSPREE_ID === "YOUR_FORM_ID") {
-      var subject = encodeURIComponent("Portfolio message from " + name);
-      var body = encodeURIComponent(message + "\n\nFrom: " + name + " (" + email + ")");
-      window.location.href = "mailto:" + EMAIL + "?subject=" + subject + "&body=" + body;
-      statusEl.textContent = "Opening your email app...";
-      return;
-    }
-    statusEl.textContent = "Sending...";
-    fetch("https://formspree.io/f/" + FORMSPREE_ID, {
-      method: "POST",
-      headers: { "Accept": "application/json", "Content-Type": "application/json" },
-      body: JSON.stringify({ name: name, email: email, message: message })
-    }).then(function (r) {
-      if (r.ok) { form.reset(); statusEl.textContent = "Thank you! Your message has been sent."; }
-      else { statusEl.textContent = "Something went wrong. Please email me directly."; }
-    }).catch(function () { statusEl.textContent = "Network error. Please email me directly."; });
-  });
-
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+<footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">i<span>.</span></span><span>ishta<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> Ishta P Jain. Designed with intention, built with curiosity.</p><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+<script defer="" src="script.js"></script>
 </body>
 </html>
